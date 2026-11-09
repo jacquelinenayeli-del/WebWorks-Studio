@@ -49,7 +49,7 @@ Before submitting, replace the placeholders below with approximately three examp
 **Why:**  Tailwind's background, text color, and font utilities to match the design reference, keepping the website's colors and headings consistent throughout the page.
 
 ## Live Site
-Add your published GitHub Pages URL here.
+https://jacquelinenayeli-del.github.io/WebWorks-Studio/
 
 ## Reminder
 The Tailwind Play CDN is being used for this instructional sprint only. It is intended for development, not production deployment workflows.
