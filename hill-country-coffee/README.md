@@ -42,7 +42,10 @@ Hill Country Coffee needs a consistent and professional website that makes it ea
 ### Known Issues / Dependencies
 
 - Café addresses and opening hours remain pending with instructor approval. The Locations page communicates this without displaying invented client information.
-- Final approved photography has not been provided.
+- Original photography and AI-generated illustrative
+  imagery have been incorporated with instructor permission.
+- Image performance and responsive cropping will be
+  reviewed during Week 15 QA.
 - Initial concerns about mobile and tablet text readability were resolved by changing the Chrome device preview scale from Fit to Window to 100%.
 - Mobile navigation intentionally remains visible and wraps instead of using a collapsible hamburger menu.
 
@@ -84,7 +87,7 @@ None.
 - [x] Logical heading hierarchy
 - [x] Keyboard-operable navigation through standard HTML links
 - [x] Visible focus styles implemented in CSS
-- [ ] Accessible color contrast verified through testing
+- [x] Accessible color contrast verified through testing
 - [x] Meaningful alternative-text decisions documented; approved photography is pending
 - [x] Descriptive links/buttons
 - [x] Responsive reflow implemented
@@ -111,8 +114,39 @@ Before submitting:
 - [x] Navigation works.
 - [x] Homepage responsive layout works at narrow, medium, and wide widths.
 - [x] Required navigation interaction works.
-- [ ] Major accessibility requirements are verified.
+- [x] Major accessibility requirements are verified.
 - [x] I used multiple meaningful Git commits.
 - [x] Backlog status is current.
-- [ ] The published GitHub Pages site works.
+- [x] The published GitHub Pages site works.
 - [x] Known issues are documented above.
+
+## Week 15 — Quality Assurance & Release Readiness
+
+### Project Links
+
+- [Published Website](https://jacquelinenayeli-del.github.io/WebWorks-Studio/hill-country-coffee/index.html)
+- [Discovery and Project Plan](docs/client-project-plan.md)
+- [Final QA Report](docs/qa-report.md)
+
+### QA Results
+
+- Functional testing: Passed
+- Responsive testing: Passed
+- Chrome and Safari testing: Passed
+- Manual accessibility testing: Passed
+- Lighthouse accessibility: 100/100 on all four pages
+- Confirmed release-blocking defects: None
+
+### Final Release Status
+
+**Ready for release within the approved MVP scope.**
+
+All four required pages are complete and tested.
+Navigation, responsive layouts, photography, and
+accessibility features work successfully.
+
+### Deferred Content
+
+Final location details remain pending with instructor
+approval. The Locations page can be updated when
+verified client information becomes available.
