@@ -2,7 +2,7 @@
 
 ## WebWorks Studio Final Client Project
 
-**Current Sprint:** Week 14 — Production  
+**Current Sprint:** Week 15 — Quality Assurance & Release Readiness
 **Role:** Junior Front-End Developer
 
 This repository continues the Hill Country Coffee client project begun in Week 13.
@@ -19,7 +19,7 @@ Hill Country Coffee needs a consistent and professional website that makes it ea
 
 **GitHub Pages URL:**
 
-## file:///Users/jackieperez/Downloads/GITHUB/Imed2315/WebWorks-Studio/hill-country-coffee/index.html
+https://jacquelinenayeli-del.github.io/WebWorks-Studio/hill-country-coffee/index.html
 
 ## MVP Production Status
 
