@@ -1,80 +1,118 @@
 # Hill Country Coffee
 
-## WebWorks Studio Client Project
+## WebWorks Studio Final Client Project
 
-This folder is the **single continuing client project** for the final WebWorks Studio sprints.
+**Current Sprint:** Week 14 — Production  
+**Role:** Junior Front-End Developer
 
-Do not create a new copy of the project each week. Continue developing this folder as the project moves from planning into production, quality assurance, and final delivery.
+This repository continues the Hill Country Coffee client project begun in Week 13.
 
-## Client
+---
 
-**Hill Country Coffee**  
-A regional Texas coffee company focused on quality coffee, welcoming neighborhood experiences, and connections to the Texas Hill Country.
+## Project Summary
 
-## Week 13 Status
+Hill Country Coffee needs a consistent and professional website that makes it easier for customers to explore the menu, find location information, and learn about the business. The MVP includes four responsive pages designed to reflect the company's welcoming atmosphere and connection to Central Texas. The website focuses on usability, accessibility, and easy navigation across different devices.
 
-**Sprint:** Discovery & Planning  
-**Role:** Junior Web Designer / Developer
+---
 
-### Current Deliverable
+## Live Development Site
 
-Complete:
+**GitHub Pages URL:**
 
-`docs/client-project-plan.md`
+## file:///Users/jackieperez/Downloads/GITHUB/Imed2315/WebWorks-Studio/hill-country-coffee/index.html
 
-This week you are deciding **what the site needs to accomplish, why it needs to accomplish it, how its content should be organized, and how the remaining work should be planned**.
+## MVP Production Status
 
-**Do not design or build the interface yet.** Formal interface design is not a Week 13 deliverable. Production begins in Week 14, when you will apply the UX, responsive-design, and interface skills developed earlier in WebWorks Studio.
+### Complete
 
-## Project Structure
+- [x] Home page with brand introduction and calls to action.
+- [x] Menu page with three approved menu categories.
+- [x] Locations page with pending information notices.
+- [x] About page with company story and values.
+- [x] Consistent navigation across all four pages.
+- [x] Shared visual system with consistent colors, typography, spacing, and buttons.
+- [x] Responsive homepage layout for desktop, tablet, and mobile devices.
 
-```text
-hill-country-coffee/
-├── README.md
-├── docs/
-│   └── client-project-plan.md
-├── assets/
-│   ├── client-brief.md
-│   ├── personas.md
-│   ├── approved-content.md
-│   └── asset-notes.md
-└── [production files added in later sprints]
-```
+### In Progress
 
-## Week 13 Planning Flow
+- [ ] Final keyboard and accessibility testing.
+- [ ] GitHub Pages deployment and verification.
+- [ ] Final quality assurance and release preparation for Week 15.
 
-Use the supplied evidence to move through this professional planning sequence:
+### Known Issues / Dependencies
 
-1. **Discovery** — understand the client, goals, users, needs, supplied content, and constraints.
-2. **Requirements & Scope** — define what the site must do and separate required work from optional or out-of-scope ideas.
-3. **Content Inventory & Organization** — identify the content available, what is missing, and how information should be grouped.
-4. **Sitemap / Information Architecture** — turn those content groups into a clear page hierarchy and navigation structure.
-5. **Technology Decision** — select an appropriate approach based on project requirements.
-6. **Production Plan** — identify milestones, risks, dependencies, backlog priorities, and completion criteria.
+- Café addresses and opening hours remain pending with instructor approval. The Locations page communicates this without displaying invented client information.
+- Final approved photography has not been provided.
+- Initial concerns about mobile and tablet text readability were resolved by changing the Chrome device preview scale from Fit to Window to 100%.
+- Mobile navigation intentionally remains visible and wraps instead of using a collapsible hamburger menu.
 
-## Important
+### Intentionally Deferred / Out of Scope
 
-Read the complete client package in `assets/` before completing the Client Project Plan.
+- Online ordering and e-commerce.
+- Customer accounts and loyalty programs.
+- Online reservations.
+- Live inventory and menu availability.
+- Newsletter subscriptions and social media integrations.
 
-Do not invent client facts, prices, locations, services, policies, or content that are not included in the supplied materials.
+---
 
-Missing information should be documented as a **question, assumption, risk, or dependency**.
+## Technology Used
 
-Your sitemap is a **planning artifact, not a wireframe**. Show pages and hierarchy; do not design page layouts.
+### HTML
 
-## Project Overview
+I used semantic HTML to organize the website with headers, navigation, main content, sections, articles, and footers. Each page has a descriptive title, a main heading, and a consistent navigation structure.
 
-Hill Country Coffee is an independent regional coffee company based in Central Texas that needs a modern, responsive, and accessible website. The project will prioritize easy access to café locations, opening hours, menu offerings, and company information.
+### CSS
 
-The planned MVP consists of four pages: Home, Menu, Locations, and About. The website will be developed using semantic HTML, custom CSS, and limited JavaScript if needed, with deployment through GitHub Pages.
+I used a shared custom CSS stylesheet without a framework. CSS variables maintain consistent brand colors, while Flexbox, CSS Grid, and media queries help create responsive layouts.
 
-## Client Project Plan
+The visual system uses warm cream, espresso brown, and muted olive green to reflect the welcoming and relaxed character of Hill Country Coffee. Georgia is used for headings, and Arial is used for body text to support readability.
 
-[View the Week 13 Client Project Plan](docs/client-project-plan.md)
+### JavaScript
 
-## Current Production Status
+The current MVP does not require custom JavaScript interactions. Navigation uses standard HTML links, and the responsive layout is handled through CSS. I chose to keep the navigation visible on smaller screens to avoid unnecessary interaction complexity.
 
-- Week 13 — Discovery and Planning
-- Week 14 — Production (Upcoming)
-- Week 15 — Quality Assurance and Refinement (Upcoming)
-- Week 16 — Final Delivery and Portfolio (Upcoming)
+### Additional Libraries
+
+None.
+
+---
+
+## Accessibility Built Into Production
+
+- [x] Semantic HTML
+- [x] Logical heading hierarchy
+- [x] Keyboard-operable navigation through standard HTML links
+- [x] Visible focus styles implemented in CSS
+- [ ] Accessible color contrast verified through testing
+- [x] Meaningful alternative-text decisions documented; approved photography is pending
+- [x] Descriptive links/buttons
+- [x] Responsive reflow implemented
+- [x] Accessible states/labels for navigation, including aria-current
+
+Manual keyboard testing and additional accessibility verification will be completed during testing and Week 15 QA.
+
+---
+
+## Week 13 Discovery
+
+The project plan remains here:
+
+[Discovery & Sprint Plan](docs/client-project-plan.md)
+
+---
+
+## Week 14 Production Handoff
+
+Before submitting:
+
+- [x] All MVP pages exist.
+- [x] Available approved content is present.
+- [x] Navigation works.
+- [x] Homepage responsive layout works at narrow, medium, and wide widths.
+- [x] Required navigation interaction works.
+- [ ] Major accessibility requirements are verified.
+- [x] I used multiple meaningful Git commits.
+- [x] Backlog status is current.
+- [ ] The published GitHub Pages site works.
+- [x] Known issues are documented above.
