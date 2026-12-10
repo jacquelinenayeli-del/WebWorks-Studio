@@ -133,23 +133,16 @@ Identify the content the client has supplied, what is still missing, and how rel
 
 At this stage, focus on **content and purpose**, not page layout.
 
-| Content / Proposed Section  | Primary Purpose                                                    | Primary User Task                                        | Supplied Content / Assets                                      | Missing / Needed                           | MVP or Future |
-| --------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------- | -------------------------------------------------------------- | ------------------------------------------ | ------------- |
-| Home / introductory content | Introduce the business and guide visitors to important information | Understand the business and access the menu or locations | Company description, brand statement, approved calls to action | Approved logo and photography, if supplied | MVP           |
-
-| Menu — Espresso & Coffee | Present coffee offerings | Review coffee and espresso options | Approved coffee and espresso list | Prices and detailed descriptions | MVP |
-
-| Menu — Tea & Other Drinks | Present alternative beverage options | Explore available beverage categories | Approved tea and beverage list | Prices and detailed descriptions | MVP |
-
-| Menu — Café Food | Present food offerings | Review breakfast, lunch, and bakery options | Approved café food categories | Prices, detailed descriptions, and dietary information | MVP |
-
-| Locations | Provide practical visit information | Find café locations and opening hours | Client requirements and approved visit-related calls to action | Instructor-approved location details and hours | MVP |
-
-| About | Communicate the company's identity and values | Learn about the business and its connection to Central Texas | Company description, brand statement, and company values | Approved supporting photography, if supplied | MVP |
-
-| Shared navigation and footer | Provide consistent access to important pages | Navigate between pages | Approved action language and proposed page organization | Confirmed social links, if included | MVP |
-
-| Additional menu details | Provide more detailed product information | Review prices, ingredients, and dietary information | General menu categories | Confirmed prices, descriptions, and allergen information | Future |
+| Content / Proposed Section   | Primary Purpose                                                    | Primary User Task                                            | Supplied Content / Assets                                      | Missing / Needed                                         | MVP or Future |
+| ---------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------ | -------------------------------------------------------------- | -------------------------------------------------------- | ------------- |
+| Home / introductory content  | Introduce the business and guide visitors to important information | Understand the business and access the menu or locations     | Company description, brand statement, approved calls to action | Approved logo and photography, if supplied               | MVP           |
+| Menu — Espresso & Coffee     | Present coffee offerings                                           | Review coffee and espresso options                           | Approved coffee and espresso list                              | Prices and detailed descriptions                         | MVP           |
+| Menu — Tea & Other Drinks    | Present alternative beverage options                               | Explore available beverage categories                        | Approved tea and beverage list                                 | Prices and detailed descriptions                         | MVP           |
+| Menu — Café Food             | Present food offerings                                             | Review breakfast, lunch, and bakery options                  | Approved café food categories                                  | Prices, detailed descriptions, and dietary information   | MVP           |
+| Locations                    | Provide practical visit information                                | Find café locations and opening hours                        | Client requirements and approved visit-related calls to action | Instructor-approved location details and hours           | MVP           |
+| About                        | Communicate the company's identity and values                      | Learn about the business and its connection to Central Texas | Company description, brand statement, and company values       | Approved supporting photography, if supplied             | MVP           |
+| Shared navigation and footer | Provide consistent access to important pages                       | Navigate between pages                                       | Approved action language and proposed page organization        | Confirmed social links, if included                      | MVP           |
+| Additional menu details      | Provide more detailed product information                          | Review prices, ingredients, and dietary information          | General menu categories                                        | Confirmed prices, descriptions, and allergen information | Future        |
 
 ## Content Grouping Notes
 
@@ -295,11 +288,9 @@ Primary Navigation: Home | Menu | Locations | About
 
 ## Information Architecture Rationale
 
-In a short paragraph, explain how this structure supports the priority user tasks and keeps important information easy to find.
+## Information Architecture Rationale
 
-[Write your explanation here.]
-
----
+## I chose a simple four-page structure with clear navigation labels to make important information easy to find. The Menu and Locations pages support the highest-priority user tasks by allowing customers to quickly review food and beverage options, find café information, and check opening hours. The homepage introduces the business and directs visitors to these pages, while the About page provides additional information about the company's values and connection to Central Texas. Consistent navigation across all four pages will help users find information regardless of which page they enter through. This structure supports all three personas while keeping the website organized, accessible, and easy to navigate across devices.
 
 # 12. Technical Approach
 
@@ -469,21 +460,20 @@ Until these questions are resolved, the project will use only approved client co
 
 # Final Planning Check
 
-- [x ] I used the supplied client brief.
-- [ x] I used all required personas.
-- [ x] I identified three prioritized business goals.
-- [x ] I wrote one user-need statement per persona.
-- [x ] I prioritized user tasks.
-- [x ] I completed the content inventory and explained how related content should be organized.
-- [x ] I wrote testable functional requirements.
-- [ x] I planned accessibility requirements.
+- [x] I used the supplied client brief.
+- [x] I used all required personas.
+- [x] I identified three prioritized business goals.
+- [x] I wrote one user-need statement per persona.
+- [x] I prioritized user tasks.
+- [x] I completed the content inventory and explained how related content should be organized.
+- [x] I wrote testable functional requirements.
+- [x] I planned accessibility requirements.
 - [x] I clearly separated MVP from future/out-of-scope ideas.
-- [x ] I created a sitemap / information architecture based on user tasks and content organization.
-- [ x] I justified my technical approach.
-- [ x] I identified production milestones.
-- [ x] I identified at least three risks/dependencies.
-- [ x] I created a prioritized backlog.
-- [x ] I created a Definition of Done.
-- [ x] I documented open questions instead of inventing answers.
-
-- [ x] I stopped at planning: I did not create Week 14 interface or production work.
+- [x] I created a sitemap / information architecture based on user tasks and content organization.
+- [x] I justified my technical approach.
+- [x] I identified production milestones.
+- [x] I identified at least three risks/dependencies.
+- [x] I created a prioritized backlog.
+- [x] I created a Definition of Done.
+- [x] I documented open questions instead of inventing answers.
+- [x] I stopped at planning: I did not create Week 14 interface or production work.
